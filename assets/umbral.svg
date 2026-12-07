@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640"><defs>
+<linearGradient id="b" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#253e32"/><stop offset=".52" stop-color="#14241f"/><stop offset="1" stop-color="#0d1715"/></linearGradient>
+<linearGradient id="a" x2="1" y2="1"><stop stop-color="#fae0a4"/><stop offset=".22" stop-color="#b27436"/><stop offset=".46" stop-color="#f9d391"/><stop offset=".68" stop-color="#9d602d"/><stop offset="1" stop-color="#e6b96e"/></linearGradient>
+<linearGradient id="f" x2=".2" y2="1"><stop stop-color="#475448"/><stop offset="1" stop-color="#192a24"/></linearGradient>
+<radialGradient id="g"><stop stop-color="#d2a861" stop-opacity=".34"/><stop offset="1" stop-color="#d2a861" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ccca9a" stroke-opacity=".12"/></pattern>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff7d0" stroke-opacity=".17" stroke-width=".6"/></pattern>
+<filter id="shadow" x="-50%" width="200%" y="-55%" height="220%"><feDropShadow dx="17" dy="24" stdDeviation="16" flood-color="#030806" flood-opacity=".82"/></filter>
+</defs>
+<path fill="url(#b)" d="M0 0h760v640H0z"/><path fill="url(#grid)" d="M0 0h760v640H0z"/><ellipse cx="377" cy="310" rx="330" ry="330" fill="url(#g)"/>
+<g fill="none" stroke="#e4bd7e" opacity=".30" stroke-width="1"><circle cx="382" cy="316" r="244"/><circle cx="382" cy="316" r="223" stroke-dasharray="2 10"/><circle cx="382" cy="316" r="166"/><path d="M382 36v560M92 316h579M64 67h50M64 67v50m633-50h-50m50 0v50M64 570h50m-50 0v-50m633 50h-50m50 0v-50"/></g>
+<g fill="#d9bf8d" opacity=".75" font-family="monospace" font-size="12" letter-spacing="2"><text x="83" y="97">ESTUDIO 01</text><text x="560" y="552">CERRAJERÍA</text></g>
+<g transform="translate(366 307) rotate(-24)" filter="url(#shadow)">
+<rect x="-113" y="-179" width="239" height="379" rx="44" fill="#0a1310" stroke="#9a6b39" stroke-width="2"/>
+<rect x="-124" y="-193" width="238" height="379" rx="41" fill="url(#a)" stroke="#f6dea1" stroke-width="2"/>
+<rect x="-112" y="-181" width="214" height="355" rx="32" fill="url(#f)" stroke="#382719" stroke-width="3"/>
+<rect x="-106" y="-175" width="202" height="343" rx="27" fill="url(#hatch)" opacity=".55"/>
+<rect x="-99" y="-168" width="188" height="330" rx="24" fill="none" stroke="#c6a76c" stroke-opacity=".58"/>
+<path d="M-93 -115H83M-93 110H83" stroke="#e7c78f" stroke-opacity=".4"/>
+<g fill="url(#a)" stroke="#4b3926" stroke-width="2"><circle cx="-5" cy="-143" r="8"/><circle cx="-5" cy="138" r="8"/></g><path d="M-9-147l8 8m-8 273 8 8" stroke="#564525" stroke-width="2"/>
+<circle cx="-5" cy="-23" r="78" fill="#1a251e" stroke="#b6814b" stroke-width="1.5"/><circle cx="-5" cy="-23" r="65" fill="url(#a)" stroke="#f3d498" stroke-width="1.5"/><circle cx="-5" cy="-23" r="52" fill="#96724a" stroke="#442e23" stroke-width="2"/><circle cx="-5" cy="-23" r="48" fill="url(#a)" opacity=".75"/><circle cx="-5" cy="-23" r="43" fill="url(#hatch)"/><path d="M-16-38c0-8 5-12 11-12s11 4 11 12c0 4-2 8-5 11l6 29H-16l5-29c-3-3-5-7-5-11z" fill="#1c231b" stroke="#533821" stroke-width="2.4"/><path d="M-36 64h62m-45 9H8" stroke="#dac589" stroke-opacity=".65"/>
+</g>
+<g transform="translate(513 389) rotate(27)" filter="url(#shadow)" fill="url(#a)" stroke="#ffe0a0" stroke-width="1.5"><path fill-rule="evenodd" d="M0-49a46 46 0 0 1 20 87l-1 96h-9v26h-22v-24h-12V38A46 46 0 0 1 0-49Zm0 16a14 14 0 1 0 0 28 14 14 0 0 0 0-28Z"/><path d="M-9 46v84m17-83v72" fill="none" stroke="#6f4526" stroke-opacity=".8"/></g>
+<g fill="#e7b865"><circle cx="165" cy="137" r="4"/><circle cx="610" cy="457" r="3"/><circle cx="626" cy="161" r="3"/></g></svg>
