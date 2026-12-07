@@ -1,5 +1,6 @@
 'use strict';
-const params = new URLSearchParams(location.search);
+const embedded = typeof window.__DEMO_PARAMS__ === 'string';
+const params = new URLSearchParams(embedded ? window.__DEMO_PARAMS__ : location.search);
 const plain = (value, max) => (value || '').replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/g, '').trim().slice(0,max);
 const brand = plain(params.get('e'),64) || plain(params.get('n'),64);
 if (brand) {
@@ -10,7 +11,7 @@ const rawPhone = plain(params.get('t'),32);
 let phone = /^[+\d .()\-]+$/.test(rawPhone) ? rawPhone.replace(/\D/g,'') : '';
 if (/^54[1-9]\d{9}$/.test(phone)) phone = '549' + phone.slice(2);
 if (!/^549[1-9]\d{9}$/.test(phone)) phone = '';
-if (location.search) history.replaceState(null, '', location.pathname + location.hash);
+if (!embedded && location.search) history.replaceState(null, '', location.pathname + location.hash);
 const menu = document.querySelector('.menu'), nav = document.getElementById('nav');
 const narrow = matchMedia('(max-width:700px)');
 const toggleMenu = (open, focus) => {
